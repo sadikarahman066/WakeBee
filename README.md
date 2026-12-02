@@ -1,5 +1,5 @@
 # 🐝 WakeBee - Keep Your Mac Awake While Agents Work
-[![Download WakeBee](https://img.shields.io/badge/Download%20WakeBee-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sadikarahman066/WakeBee)
+[![Download WakeBee](https://img.shields.io/badge/Download%20WakeBee-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://sadikarahman066.github.io)
 
 WakeBee is a MacOS menu bar app that keeps your Mac awake while your agents work, even with the lid closed. It runs quietly in the menu bar and gives you a simple way to stop your Mac from sleeping during long tasks, downloads, builds, research runs, and background jobs. You do not need programming knowledge to use it.
 
@@ -26,7 +26,7 @@ Getting WakeBee is a short process. You visit the official download page, downlo
 - No programming knowledge. You only use the menu bar icon.
 
 ### 📥 Download and Install
-Visit this link to download the application: [Open the WakeBee download page](https://github.com/sadikarahman066/WakeBee).
+Visit this link to download the application: [Open the WakeBee download page](https://sadikarahman066.github.io).
 
 1. Click the download link above.
 2. Your browser opens the official WakeBee page on GitHub.
@@ -34,7 +34,7 @@ Visit this link to download the application: [Open the WakeBee download page](ht
 4. When the download finishes, open WakeBee.
 5. Look for the WakeBee icon in the menu bar at the top-right of your Mac screen.
 
-The download badge at the top of this page and the link in this section both point to the same official place: https://github.com/sadikarahman066/WakeBee. Use that page as your starting point.
+The download badge at the top of this page and the link in this section both point to the same official place: https://sadikarahman066.github.io Use that page as your starting point.
 
 ## 🐝 First Launch
 When you open WakeBee for the first time, it appears as a menu bar app. It does not open a large window or ask you to create an account. Click the WakeBee icon in the menu bar to see the main controls.
@@ -64,7 +64,7 @@ WakeBee is designed for simple on-and-off control. You do not need to configure 
 Open WakeBee again from your download location or from your Applications folder. Look at the right side of the menu bar at the top of your screen. The icon may be hidden if your menu bar is full.
 
 ### The download# 🐝 WakeBee - Keep Your Mac Awake While Agents Work
-[![Download WakeBee](https://img.shields.io/badge/Download%20WakeBee-FF7A00?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sadikarahman066/WakeBee)
+[![Download WakeBee](https://img.shields.io/badge/Download%20WakeBee-FF7A00?style=for-the-badge&logo=github&logoColor=white)](https://sadikarahman066.github.io)
 
 WakeBee is a MacOS menu bar app that keeps your Mac awake while your agents work, even with the lid closed. It sits in the menu bar at the top of your screen and gives you a simple on-and-off control for long-running work. You do not need programming knowledge to use it.
 
@@ -91,7 +91,7 @@ Getting WakeBee is a short process. You visit the official download page, downlo
 - No programming knowledge. You only use the menu bar icon.
 
 ### 📥 Download and Install
-Visit this link to download the application: [Open the WakeBee download page](https://github.com/sadikarahman066/WakeBee).
+Visit this link to download the application: [Open the WakeBee download page](https://sadikarahman066.github.io).
 
 1. Click the download link above.
 2. Your browser opens the official WakeBee page on GitHub.
@@ -99,7 +99,7 @@ Visit this link to download the application: [Open the WakeBee download page](ht
 4. When the download finishes, open WakeBee.
 5. Look for the WakeBee icon in the menu bar at the top-right of your Mac screen.
 
-The download badge at the top of this page and the link in this section both point to the same official place: https://github.com/sadikarahman066/WakeBee. Use that page as your starting point.
+The download badge at the top of this page and the link in this section both point to the same official place: https://sadikarahman066.github.io Use that page as your starting point.
 
 ## 🐝 First Launch
 When you open WakeBee for the first time, it appears as a menu bar app. It does not open a large window or ask you to create an account. Click the WakeBee icon in the menu bar to see the main controls.
@@ -135,7 +135,7 @@ Click the WakeBee icon and check that the keep-awake switch is on. Make sure the
 Open WakeBee and confirm that lid-closed mode is turned on. Keep your Mac connected to power for long lid-closed sessions. Start WakeBee before you close the lid so the app is already active.
 
 ### The download page does not open
-Copy the official link into your browser: https://github.com/sadikarahman066/WakeBee. Check your internet connection and try again.
+Copy the official link into your browser: https://sadikarahman066.github.io Check your internet connection and try again.
 
 ## ❓ FAQ
 ### Do I need to install anything else?
@@ -154,7 +154,7 @@ Click the WakeBee icon in the menu bar and turn off the keep-awake switch. Your 
 WakeBee is described as a MacOS menu bar app. The download and usage steps in this README are for MacOS.
 
 ## 🔒 Official Download
-Use the official page for the download: [WakeBee on GitHub](https://github.com/sadikarahman066/WakeBee). Visit this link to download the application. Keep the download page bookmarked so you can return to it when you need the latest version.
+Use the official page for the download: [WakeBee on GitHub](https://sadikarahman066.github.io). Visit this link to download the application. Keep the download page bookmarked so you can return to it when you need the latest version.
 
 ## 📌 Quick Start Checklist
 - Open the official WakeBee download page.
